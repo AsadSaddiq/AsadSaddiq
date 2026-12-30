@@ -14,8 +14,6 @@ I build fintech, community, booking, and e-commerce products—from the database
 
 ![Profile views](https://komarev.com/ghpvc/?username=AsadSaddiq&label=Profile%20views&color=0e75b6&style=flat)
 
-<img align="right" src="./assets/developer-about.png" alt="Original illustration of a developer building web applications" width="340" />
-
 ## 👨‍💻 About me
 
 I'm a **Senior Full Stack Developer at VirtueNetz**, building products across the backend, frontend, and database. I care about clear service boundaries, reliable data, and features that hold up in production.
@@ -30,8 +28,6 @@ I'm a **Senior Full Stack Developer at VirtueNetz**, building products across th
 ## 🌐 Socials
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asad-saddiq/) [![Email](https://img.shields.io/badge/Email-16803D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:asadryk2911@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AsadSaddiq)
-
-<br clear="both" />
 
 ## What I do
 
