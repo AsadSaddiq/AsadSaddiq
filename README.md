@@ -1,18 +1,37 @@
+<p align="center">
+  <img src="./assets/developer-banner.png" alt="Full Stack Developer — original illustration of a developer at work" width="100%" />
+</p>
+
 <div align="center">
 
-# Hi, I'm Asad Siddique 👋
+# Hi 👋, I'm Asad Siddique
 
 ### Senior Full Stack Developer · Backend Architecture · AI Engineering
 
 I build fintech, community, booking, and e-commerce products—from the database to the interface.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/asad-saddiq/) [![Email](https://img.shields.io/badge/Email-Let%27s%20talk-16803D?style=flat-square)](mailto:asadryk2911@gmail.com) ![Based in Pakistan](https://img.shields.io/badge/Based%20in-Pakistan-334155?style=flat-square) ![Remote opportunities](https://img.shields.io/badge/Remote-Full--time%20%26%20contract-334155?style=flat-square)
-
 </div>
 
-I'm a **Senior Full Stack Developer at VirtueNetz**, based in Lahore, Pakistan. I work across backend architecture, APIs, frontend development, and production delivery, with a particular focus on payments, background processing, and real-time communication.
+![Profile views](https://komarev.com/ghpvc/?username=AsadSaddiq&label=Profile%20views&color=0e75b6&style=flat)
 
-My work includes an escrow platform, a large community forum migration, transactional booking workflows, and an AI-powered collaboration product. I care about clear service boundaries, reliable data, and features that hold up in production.
+<img align="right" src="./assets/developer-about.png" alt="Original illustration of a developer building web applications" width="340" />
+
+## 👨‍💻 About me
+
+I'm a **Senior Full Stack Developer at VirtueNetz**, building products across the backend, frontend, and database. I care about clear service boundaries, reliable data, and features that hold up in production.
+
+- 💼 My work spans **fintech, community, booking, and e-commerce** products.
+- 🛠️ Ask me about **Node.js, NestJS, React, Next.js, Python, and Django**.
+- ⚡ I build **payment workflows, background jobs, and real-time experiences**.
+- 🤖 I work with **LLM integrations, RAG, and AI agents**.
+- 🌍 Based in **Lahore, Pakistan**; open to remote full-time and contract work.
+- 📫 Reach me at **[asadryk2911@gmail.com](mailto:asadryk2911@gmail.com)**.
+
+## 🌐 Socials
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asad-saddiq/) [![Email](https://img.shields.io/badge/Email-16803D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:asadryk2911@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AsadSaddiq)
+
+<br clear="both" />
 
 ## What I do
 
